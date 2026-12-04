@@ -38,7 +38,53 @@ loading="lazy" data-zoomable /&gt;&lt;/div&gt;
 &lt;/div&gt;&lt;figcaption&gt;
 MAPPO under centralised training, decentralised execution with hard action masking (source: github.com/muhammedsara/MAPPO_DisasterWaste)
 &lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/p&gt;</description></item><item><title>Edge-AI Earthquake Early Warning on Smartphones &amp; IoT (Open Source)</title><link>https://muhammedsara.github.io/project/edge-ai-eew/</link><pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/project/edge-ai-eew/</guid><description>&lt;h3 id="overview"&gt;Overview&lt;/h3&gt;
+&lt;/p&gt;</description></item><item><title>Privacy</title><link>https://muhammedsara.github.io/privacy/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/privacy/</guid><description>&lt;p&gt;This is a personal academic and freelance website. I use web analytics to see how visitors find the site and which publications, projects and services they look at. &lt;strong&gt;No ads, no advertising cookies, and no data is sold or shared for marketing.&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="what-is-used"&gt;What is used&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Tool&lt;/th&gt;
+&lt;th&gt;Purpose&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Google Analytics 4&lt;/strong&gt; (Google LLC)&lt;/td&gt;
+&lt;td&gt;Visit statistics: pages viewed, how visitors arrive, approximate location, device type&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Google Tag Manager&lt;/strong&gt; (Google LLC)&lt;/td&gt;
+&lt;td&gt;Loads and manages the measurement tags&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Microsoft Clarity&lt;/strong&gt; (Microsoft Corp.)&lt;/td&gt;
+&lt;td&gt;Heatmaps and session replays that show how the pages are used (typed text is masked)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="what-is-collected"&gt;What is collected&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Pages visited, time on page and scroll depth&lt;/li&gt;
+&lt;li&gt;How you arrived: referring website, search engine, social network or campaign link&lt;/li&gt;
+&lt;li&gt;Approximate location (country and city, derived from your IP address; Google Analytics does not store the IP address itself)&lt;/li&gt;
+&lt;li&gt;Browser, operating system, device type and screen size&lt;/li&gt;
+&lt;li&gt;Interactions on this site, such as downloading the CV, opening a publication, or clicking the e-mail and social links&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Clarity masks text you type into form fields. The contact form only opens your own e-mail app; nothing you write there is stored on this website.&lt;/p&gt;
+&lt;p&gt;Cookies set: _ga and _ga_* (Google Analytics), _clck and _clsk (Clarity). Advertising and personalisation signals are switched off.&lt;/p&gt;
+&lt;h2 id="your-choice"&gt;Your choice&lt;/h2&gt;
+&lt;p&gt;You can switch analytics off for this browser here. Google Analytics then stops setting cookies and Clarity is not loaded. The choice is saved in your browser&amp;rsquo;s local storage.&lt;/p&gt;
+&lt;div id="ms-privacy-choice" class="ms-privacy-choice"&gt;&lt;p&gt;Loading…&lt;/p&gt;&lt;/div&gt;
+&lt;p&gt;Browser features such as tracking protection, or ad and script blockers, also stop these tools.&lt;/p&gt;
+&lt;h2 id="retention-and-providers"&gt;Retention and providers&lt;/h2&gt;
+&lt;p&gt;Google Analytics data is kept for 14 months. Providers&amp;rsquo; privacy notices:
+·
+·
+.&lt;/p&gt;
+&lt;h2 id="contact"&gt;Contact&lt;/h2&gt;
+&lt;p&gt;For questions about your data, write to
+.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Last updated: December 2026&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Edge-AI Earthquake Early Warning on Smartphones &amp; IoT (Open Source)</title><link>https://muhammedsara.github.io/project/edge-ai-eew/</link><pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/project/edge-ai-eew/</guid><description>&lt;h3 id="overview"&gt;Overview&lt;/h3&gt;
 &lt;p&gt;Two open-source research systems from my Ph.D. work on smartphone-based earthquake early warning (EEW):&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;realtimeeq&lt;/strong&gt;: a balanced comparison of five deep architectures (CNN, CNN-LSTM, CNN-GRU, CNN-BiLSTM-Attention, TCN) on a &lt;strong&gt;35.4M-window&lt;/strong&gt; dataset, with INT8 TFLite models of &lt;strong&gt;44–138 KB&lt;/strong&gt; running in &lt;strong&gt;3.2–6.4 ms&lt;/strong&gt; per window on Android. →
@@ -148,7 +194,7 @@ loading="lazy" data-zoomable /&gt;&lt;/div&gt;
 &lt;/div&gt;&lt;figcaption&gt;
 Role-specific MAPPO policies with bidirectional ABC integration (source: github.com/muhammedsara/d_mappo_abc)
 &lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/p&gt;</description></item><item><title>From Unstructured Documents to Intelligent Insights: An End-to-End AI Pipeline for Global Tax Compliance</title><link>https://muhammedsara.github.io/publication/asn-2026-document-ai-tax-compliance/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/asn-2026-document-ai-tax-compliance/</guid><description/></item><item><title>Projects</title><link>https://muhammedsara.github.io/projects/</link><pubDate>Sun, 19 May 2024 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/projects/</guid><description/></item><item><title>KURTAR — IoT &amp; AI-Based Disaster Victim Detection and Coordination Platform</title><link>https://muhammedsara.github.io/project/kurtar/</link><pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/project/kurtar/</guid><description>&lt;h3 id="project-overview"&gt;Project Overview&lt;/h3&gt;
+&lt;/p&gt;</description></item><item><title>From Unstructured Documents to Intelligent Insights: An End-to-End AI Pipeline for Global Tax Compliance</title><link>https://muhammedsara.github.io/publication/asn-2026-document-ai-tax-compliance/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/asn-2026-document-ai-tax-compliance/</guid><description>&lt;p&gt;🏆 Presented at &lt;strong&gt;REDin &amp;lsquo;26&lt;/strong&gt;. This work received the &lt;strong&gt;R&amp;amp;D Project of the Year&lt;/strong&gt; and &lt;strong&gt;Interdisciplinary R&amp;amp;D&lt;/strong&gt; awards at REDin Summit 2026 (May 2026).&lt;/p&gt;</description></item><item><title>Projects</title><link>https://muhammedsara.github.io/projects/</link><pubDate>Sun, 19 May 2024 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/projects/</guid><description/></item><item><title>KURTAR — IoT &amp; AI-Based Disaster Victim Detection and Coordination Platform</title><link>https://muhammedsara.github.io/project/kurtar/</link><pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/project/kurtar/</guid><description>&lt;h3 id="project-overview"&gt;Project Overview&lt;/h3&gt;
 &lt;p&gt;The &lt;strong&gt;KURTAR Project&lt;/strong&gt; aims to revolutionize disaster response by combining &lt;strong&gt;IoT, mobile devices, and AI-driven decision systems&lt;/strong&gt;. During earthquakes or similar emergencies, the platform collects real-time data from mobile phones, wearables, and distributed IoT sensors. This data is processed by &lt;strong&gt;machine learning and deep learning models&lt;/strong&gt;, enabling autonomous decision-making to assist rescue teams in coordination and victim detection.&lt;/p&gt;
 &lt;h3 id="key-features"&gt;Key Features&lt;/h3&gt;
 &lt;ul&gt;
