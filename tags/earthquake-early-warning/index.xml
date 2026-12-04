@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Earthquake Early Warning | Muhammed ŞARA — AI Engineer &amp; Researcher</title><link>https://muhammedsara.github.io/tags/earthquake-early-warning/</link><atom:link href="https://muhammedsara.github.io/tags/earthquake-early-warning/index.xml" rel="self" type="application/rss+xml"/><description>Earthquake Early Warning</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en</language><lastBuildDate>Sat, 01 May 2027 00:00:00 +0000</lastBuildDate><image><url>https://muhammedsara.github.io/media/sharing.jpg</url><title>Earthquake Early Warning</title><link>https://muhammedsara.github.io/tags/earthquake-early-warning/</link></image><item><title>Reducing False Alarms in Crowd-sourced Earthquake Early Warning via Hybrid Edge Intelligence</title><link>https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/</link><pubDate>Sat, 01 May 2027 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/</guid><description>&lt;h3 id="highlights"&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Three-tier architecture: on-device detection, regional gateway consensus, alert dissemination.&lt;/li&gt;
+&lt;li&gt;The same compact INT8 CNN runs on smartphones and IoT anchors; no raw waveform leaves the device.&lt;/li&gt;
+&lt;li&gt;IoT-anchor verification and reliability-weighted voting suppress correlated (crowd, traffic, construction) false alarms.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&lt;figure id="figure-three-tier-hybrid-edge-intelligence-architecture-source-githubcommuhammedsaraeew-system"&gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="System architecture"
+srcset="https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/architecture_hu_f89062639c983d37.webp 320w, https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/architecture_hu_25f1f885440fb8b8.webp 480w, https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/architecture_hu_334000e5d61f29a2.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/architecture_hu_f89062639c983d37.webp"
+width="760"
+height="466"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;figcaption&gt;
+Three-tier hybrid edge-intelligence architecture (source: github.com/muhammedsara/eew-system)
+&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item><item><title>Edge-AI Earthquake Early Warning on Smartphones &amp; IoT (Open Source)</title><link>https://muhammedsara.github.io/project/edge-ai-eew/</link><pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/project/edge-ai-eew/</guid><description>&lt;h3 id="overview"&gt;Overview&lt;/h3&gt;
+&lt;p&gt;Two open-source research systems from my Ph.D. work on smartphone-based earthquake early warning (EEW):&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;realtimeeq&lt;/strong&gt;: a balanced comparison of five deep architectures (CNN, CNN-LSTM, CNN-GRU, CNN-BiLSTM-Attention, TCN) on a &lt;strong&gt;35.4M-window&lt;/strong&gt; dataset, with INT8 TFLite models of &lt;strong&gt;44–138 KB&lt;/strong&gt; running in &lt;strong&gt;3.2–6.4 ms&lt;/strong&gt; per window on Android. →
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;eew-system&lt;/strong&gt;: a hybrid smartphone + IoT-anchor network where every device runs the same compact CNN and a regional edge gateway issues alerts through weighted spatio-temporal consensus, sharply reducing correlated false alarms. →
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="engineering-highlights"&gt;Engineering highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Full pipeline: sensing, resampling, band-pass filtering, windowing, on-device inference, majority vote, alerting.&lt;/li&gt;
+&lt;li&gt;Shake-table experiments with seven phones and tablets replaying real earthquake records.&lt;/li&gt;
+&lt;li&gt;Privacy by design: no raw waveform or fine-grained location leaves the device.&lt;/li&gt;
+&lt;li&gt;Reproducible benchmarks, trained models and Android app in the repositories.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&lt;figure id="figure-shake-table-data-collection-with-smartphones-and-tablets"&gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="Shake-table setup"
+srcset="https://muhammedsara.github.io/project/edge-ai-eew/shake_table_hu_a1a8c9e38b65275d.webp 320w, https://muhammedsara.github.io/project/edge-ai-eew/shake_table_hu_a05d3b3b5d6f3cc7.webp 480w, https://muhammedsara.github.io/project/edge-ai-eew/shake_table_hu_1c56d68c315d2655.webp 556w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://muhammedsara.github.io/project/edge-ai-eew/shake_table_hu_a1a8c9e38b65275d.webp"
+width="556"
+height="760"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;figcaption&gt;
+Shake-table data collection with smartphones and tablets
+&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item><item><title>Real-time Seismic Detection with Edge-AI: A Balanced Comparison</title><link>https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/</link><pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/</guid><description>&lt;h3 id="highlights"&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;35.4M-window unified dataset; balanced evaluation via a sampling index (no data duplication).&lt;/li&gt;
+&lt;li&gt;CNN-GRU, CNN-BiLSTM-Attention and TCN deployed on Android as INT8 TFLite models (44–138 KB, 3.2–6.4 ms/window).&lt;/li&gt;
+&lt;li&gt;Provenance-stratified analysis shows how device sampling rate bounds achievable detection performance.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&lt;figure id="figure-on-device-sensing-three-model-inference-and-majority-vote-decision-source-githubcommuhammedsararealtimeeq"&gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="On-device pipeline"
+srcset="https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/architecture_hu_8a84e44b9717505b.webp 320w, https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/architecture_hu_8f2cc8b80e4c6ac6.webp 480w, https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/architecture_hu_5228c303b72856dc.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/architecture_hu_8a84e44b9717505b.webp"
+width="760"
+height="465"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;figcaption&gt;
+On-device sensing, three-model inference and majority-vote decision (source: github.com/muhammedsara/realtimeeq)
+&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item></channel></rss>

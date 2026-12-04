@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Task Scheduling | Muhammed ŞARA — AI Engineer &amp; Researcher</title><link>https://muhammedsara.github.io/tags/task-scheduling/</link><atom:link href="https://muhammedsara.github.io/tags/task-scheduling/index.xml" rel="self" type="application/rss+xml"/><description>Task Scheduling</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en</language><lastBuildDate>Sat, 17 Oct 2026 00:00:00 +0000</lastBuildDate><image><url>https://muhammedsara.github.io/media/sharing.jpg</url><title>Task Scheduling</title><link>https://muhammedsara.github.io/tags/task-scheduling/</link></image><item><title>D-MAPPO-ABC: Distributed Multi-agent Proximal Policy Optimization Enhanced with Artificial Bee Colony for Edge Computing Task Scheduling</title><link>https://muhammedsara.github.io/publication/aor-2026-d-mappo-abc/</link><pubDate>Sat, 17 Oct 2026 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/aor-2026-d-mappo-abc/</guid><description>&lt;h3 id="highlights"&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;ABC&amp;rsquo;s employed, onlooker and scout roles mapped to heterogeneous MAPPO policy networks.&lt;/li&gt;
+&lt;li&gt;Bidirectional integration: ABC fitness guides prioritized replay, RL rewards update food sources.&lt;/li&gt;
+&lt;li&gt;−95% task latency vs. heuristics, +27.8% reward vs. the best MARL baseline, 0% deadline misses.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&lt;figure id="figure-role-specific-mappo-policies-with-bidirectional-abc-integration-source-githubcommuhammedsarad_mappo_abc"&gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="D-MAPPO-ABC architecture"
+srcset="https://muhammedsara.github.io/publication/aor-2026-d-mappo-abc/architecture_hu_60e47dfcb275245a.webp 320w, https://muhammedsara.github.io/publication/aor-2026-d-mappo-abc/architecture_hu_13630f2b3ced649a.webp 480w, https://muhammedsara.github.io/publication/aor-2026-d-mappo-abc/architecture_hu_f5bc5d62f456f165.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://muhammedsara.github.io/publication/aor-2026-d-mappo-abc/architecture_hu_60e47dfcb275245a.webp"
+width="760"
+height="539"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;figcaption&gt;
+Role-specific MAPPO policies with bidirectional ABC integration (source: github.com/muhammedsara/d_mappo_abc)
+&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item></channel></rss>

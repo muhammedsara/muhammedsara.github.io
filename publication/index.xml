@@ -1,50 +1,81 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Publications | Muhammed ŞARA — AI &amp; Computer Vision</title>
-    <link>https://muhammedsara.github.io/publication/</link>
-      <atom:link href="https://muhammedsara.github.io/publication/index.xml" rel="self" type="application/rss+xml" />
-    <description>Publications</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en</language>
-    <image>
-      <url>https://muhammedsara.github.io/media/icon_hu_b179389d8d4f547.png</url>
-      <title>Publications</title>
-      <link>https://muhammedsara.github.io/publication/</link>
-    </image>
-    
-    <item>
-      <title>Prediction of Air Quality from PM10 Concentrations and Meteorological Information Using Cross-Data Analytics</title>
-      <link>https://muhammedsara.github.io/publication/msc-thesis/</link>
-      <pubDate>Fri, 30 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>https://muhammedsara.github.io/publication/msc-thesis/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>A Reproducible Educational Plan to Teach Mini Autonomous Race Car Programming</title>
-      <link>https://muhammedsara.github.io/publication/preprint/</link>
-      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
-      <guid>https://muhammedsara.github.io/publication/preprint/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>CNN Based Traffic Sign Recognition for Mini Autonomous Vehicles</title>
-      <link>https://muhammedsara.github.io/publication/conference-paper/</link>
-      <pubDate>Mon, 01 Jan 2018 00:00:00 +0000</pubDate>
-      <guid>https://muhammedsara.github.io/publication/conference-paper/</guid>
-      <description>&lt;p&gt;Add any extra notes or figures here if you want. The BibTeX is in &lt;code&gt;cite.bib&lt;/code&gt;.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>End-to-end Learning Model Design for Steering Autonomous Vehicle</title>
-      <link>https://muhammedsara.github.io/publication/journal-article/</link>
-      <pubDate>Mon, 01 Jan 2018 00:00:00 +0000</pubDate>
-      <guid>https://muhammedsara.github.io/publication/journal-article/</guid>
-      <description>&lt;p&gt;(Optional) Supplementary notes or figures can go here. The BibTeX is in &lt;code&gt;cite.bib&lt;/code&gt;.&lt;/p&gt;
-</description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Publications | Muhammed ŞARA — AI Engineer &amp; Researcher</title><link>https://muhammedsara.github.io/publication/</link><atom:link href="https://muhammedsara.github.io/publication/index.xml" rel="self" type="application/rss+xml"/><description>Publications</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en</language><image><url>https://muhammedsara.github.io/media/sharing.jpg</url><title>Publications</title><link>https://muhammedsara.github.io/publication/</link></image><item><title>Reducing False Alarms in Crowd-sourced Earthquake Early Warning via Hybrid Edge Intelligence</title><link>https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/</link><pubDate>Sat, 01 May 2027 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/</guid><description>&lt;h3 id="highlights"&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Three-tier architecture: on-device detection, regional gateway consensus, alert dissemination.&lt;/li&gt;
+&lt;li&gt;The same compact INT8 CNN runs on smartphones and IoT anchors; no raw waveform leaves the device.&lt;/li&gt;
+&lt;li&gt;IoT-anchor verification and reliability-weighted voting suppress correlated (crowd, traffic, construction) false alarms.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&lt;figure id="figure-three-tier-hybrid-edge-intelligence-architecture-source-githubcommuhammedsaraeew-system"&gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="System architecture"
+srcset="https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/architecture_hu_f89062639c983d37.webp 320w, https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/architecture_hu_25f1f885440fb8b8.webp 480w, https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/architecture_hu_334000e5d61f29a2.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/architecture_hu_f89062639c983d37.webp"
+width="760"
+height="466"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;figcaption&gt;
+Three-tier hybrid edge-intelligence architecture (source: github.com/muhammedsara/eew-system)
+&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item><item><title>Multi-agent Reinforcement Learning for Post-disaster Waste Management on Dynamic Road Networks: A Multi-agent Proximal Policy Optimization Approach with Hard Action Masking</title><link>https://muhammedsara.github.io/publication/asoc-2026-marl-disaster-waste/</link><pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/asoc-2026-marl-disaster-waste/</guid><description>&lt;h3 id="highlights"&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;MAPPO–CTDE framework for multi-vehicle post-disaster waste routing on dynamic road networks.&lt;/li&gt;
+&lt;li&gt;Hard action masking eliminates constraint violations and is essential for learning.&lt;/li&gt;
+&lt;li&gt;Best multi-objective reward in all four scenarios across 30 seeds; zero-shot transfer to 4× damage intensity.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&lt;figure id="figure-mappo-under-centralised-training-decentralised-execution-with-hard-action-masking-source-githubcommuhammedsaramappo_disasterwaste"&gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="MAPPO-CTDE architecture"
+srcset="https://muhammedsara.github.io/publication/asoc-2026-marl-disaster-waste/architecture_hu_a990815d2abe2561.webp 320w, https://muhammedsara.github.io/publication/asoc-2026-marl-disaster-waste/architecture_hu_6a10d5af9fa2c896.webp 480w, https://muhammedsara.github.io/publication/asoc-2026-marl-disaster-waste/architecture_hu_cf1c09d9f1d2350.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://muhammedsara.github.io/publication/asoc-2026-marl-disaster-waste/architecture_hu_a990815d2abe2561.webp"
+width="760"
+height="391"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;figcaption&gt;
+MAPPO under centralised training, decentralised execution with hard action masking (source: github.com/muhammedsara/MAPPO_DisasterWaste)
+&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item><item><title>Real-time Seismic Detection with Edge-AI: A Balanced Comparison</title><link>https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/</link><pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/</guid><description>&lt;h3 id="highlights"&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;35.4M-window unified dataset; balanced evaluation via a sampling index (no data duplication).&lt;/li&gt;
+&lt;li&gt;CNN-GRU, CNN-BiLSTM-Attention and TCN deployed on Android as INT8 TFLite models (44–138 KB, 3.2–6.4 ms/window).&lt;/li&gt;
+&lt;li&gt;Provenance-stratified analysis shows how device sampling rate bounds achievable detection performance.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&lt;figure id="figure-on-device-sensing-three-model-inference-and-majority-vote-decision-source-githubcommuhammedsararealtimeeq"&gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="On-device pipeline"
+srcset="https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/architecture_hu_8a84e44b9717505b.webp 320w, https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/architecture_hu_8f2cc8b80e4c6ac6.webp 480w, https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/architecture_hu_5228c303b72856dc.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/architecture_hu_8a84e44b9717505b.webp"
+width="760"
+height="465"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;figcaption&gt;
+On-device sensing, three-model inference and majority-vote decision (source: github.com/muhammedsara/realtimeeq)
+&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item><item><title>D-MAPPO-ABC: Distributed Multi-agent Proximal Policy Optimization Enhanced with Artificial Bee Colony for Edge Computing Task Scheduling</title><link>https://muhammedsara.github.io/publication/aor-2026-d-mappo-abc/</link><pubDate>Sat, 17 Oct 2026 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/aor-2026-d-mappo-abc/</guid><description>&lt;h3 id="highlights"&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;ABC&amp;rsquo;s employed, onlooker and scout roles mapped to heterogeneous MAPPO policy networks.&lt;/li&gt;
+&lt;li&gt;Bidirectional integration: ABC fitness guides prioritized replay, RL rewards update food sources.&lt;/li&gt;
+&lt;li&gt;−95% task latency vs. heuristics, +27.8% reward vs. the best MARL baseline, 0% deadline misses.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&lt;figure id="figure-role-specific-mappo-policies-with-bidirectional-abc-integration-source-githubcommuhammedsarad_mappo_abc"&gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="D-MAPPO-ABC architecture"
+srcset="https://muhammedsara.github.io/publication/aor-2026-d-mappo-abc/architecture_hu_60e47dfcb275245a.webp 320w, https://muhammedsara.github.io/publication/aor-2026-d-mappo-abc/architecture_hu_13630f2b3ced649a.webp 480w, https://muhammedsara.github.io/publication/aor-2026-d-mappo-abc/architecture_hu_f5bc5d62f456f165.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://muhammedsara.github.io/publication/aor-2026-d-mappo-abc/architecture_hu_60e47dfcb275245a.webp"
+width="760"
+height="539"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;figcaption&gt;
+Role-specific MAPPO policies with bidirectional ABC integration (source: github.com/muhammedsara/d_mappo_abc)
+&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item><item><title>From Unstructured Documents to Intelligent Insights: An End-to-End AI Pipeline for Global Tax Compliance</title><link>https://muhammedsara.github.io/publication/asn-2026-document-ai-tax-compliance/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/asn-2026-document-ai-tax-compliance/</guid><description/></item><item><title>Prediction of Air Quality from PM10 Concentrations and Meteorological Information Using Cross-Data Analytics</title><link>https://muhammedsara.github.io/publication/msc-thesis/</link><pubDate>Fri, 30 Jun 2023 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/msc-thesis/</guid><description/></item><item><title>A Reproducible Educational Plan to Teach Mini Autonomous Race Car Programming</title><link>https://muhammedsara.github.io/publication/preprint/</link><pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/preprint/</guid><description/></item><item><title>CNN Based Traffic Sign Recognition for Mini Autonomous Vehicles</title><link>https://muhammedsara.github.io/publication/conference-paper/</link><pubDate>Mon, 01 Jan 2018 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/conference-paper/</guid><description/></item><item><title>End-to-end Learning Model Design for Steering Autonomous Vehicle</title><link>https://muhammedsara.github.io/publication/journal-article/</link><pubDate>Mon, 01 Jan 2018 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/journal-article/</guid><description/></item></channel></rss>

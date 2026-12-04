@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>TinyML | Muhammed ŞARA — AI Engineer &amp; Researcher</title><link>https://muhammedsara.github.io/tags/tinyml/</link><atom:link href="https://muhammedsara.github.io/tags/tinyml/index.xml" rel="self" type="application/rss+xml"/><description>TinyML</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en</language><lastBuildDate>Sat, 01 May 2027 00:00:00 +0000</lastBuildDate><image><url>https://muhammedsara.github.io/media/sharing.jpg</url><title>TinyML</title><link>https://muhammedsara.github.io/tags/tinyml/</link></image><item><title>Reducing False Alarms in Crowd-sourced Earthquake Early Warning via Hybrid Edge Intelligence</title><link>https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/</link><pubDate>Sat, 01 May 2027 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/</guid><description>&lt;h3 id="highlights"&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Three-tier architecture: on-device detection, regional gateway consensus, alert dissemination.&lt;/li&gt;
+&lt;li&gt;The same compact INT8 CNN runs on smartphones and IoT anchors; no raw waveform leaves the device.&lt;/li&gt;
+&lt;li&gt;IoT-anchor verification and reliability-weighted voting suppress correlated (crowd, traffic, construction) false alarms.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&lt;figure id="figure-three-tier-hybrid-edge-intelligence-architecture-source-githubcommuhammedsaraeew-system"&gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="System architecture"
+srcset="https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/architecture_hu_f89062639c983d37.webp 320w, https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/architecture_hu_25f1f885440fb8b8.webp 480w, https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/architecture_hu_334000e5d61f29a2.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://muhammedsara.github.io/publication/fgcs-2027-eew-hybrid-edge/architecture_hu_f89062639c983d37.webp"
+width="760"
+height="466"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;figcaption&gt;
+Three-tier hybrid edge-intelligence architecture (source: github.com/muhammedsara/eew-system)
+&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item></channel></rss>

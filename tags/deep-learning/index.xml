@@ -1,25 +1,21 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Deep Learning | Muhammed ŞARA — AI &amp; Computer Vision</title>
-    <link>https://muhammedsara.github.io/tags/deep-learning/</link>
-      <atom:link href="https://muhammedsara.github.io/tags/deep-learning/index.xml" rel="self" type="application/rss+xml" />
-    <description>Deep Learning</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en</language><lastBuildDate>Mon, 01 Jan 2018 00:00:00 +0000</lastBuildDate>
-    <image>
-      <url>https://muhammedsara.github.io/media/icon_hu_b179389d8d4f547.png</url>
-      <title>Deep Learning</title>
-      <link>https://muhammedsara.github.io/tags/deep-learning/</link>
-    </image>
-    
-    <item>
-      <title>End-to-end Learning Model Design for Steering Autonomous Vehicle</title>
-      <link>https://muhammedsara.github.io/publication/journal-article/</link>
-      <pubDate>Mon, 01 Jan 2018 00:00:00 +0000</pubDate>
-      <guid>https://muhammedsara.github.io/publication/journal-article/</guid>
-      <description>&lt;p&gt;(Optional) Supplementary notes or figures can go here. The BibTeX is in &lt;code&gt;cite.bib&lt;/code&gt;.&lt;/p&gt;
-</description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Deep Learning | Muhammed ŞARA — AI Engineer &amp; Researcher</title><link>https://muhammedsara.github.io/tags/deep-learning/</link><atom:link href="https://muhammedsara.github.io/tags/deep-learning/index.xml" rel="self" type="application/rss+xml"/><description>Deep Learning</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en</language><lastBuildDate>Thu, 19 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://muhammedsara.github.io/media/sharing.jpg</url><title>Deep Learning</title><link>https://muhammedsara.github.io/tags/deep-learning/</link></image><item><title>Real-time Seismic Detection with Edge-AI: A Balanced Comparison</title><link>https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/</link><pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/</guid><description>&lt;h3 id="highlights"&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;35.4M-window unified dataset; balanced evaluation via a sampling index (no data duplication).&lt;/li&gt;
+&lt;li&gt;CNN-GRU, CNN-BiLSTM-Attention and TCN deployed on Android as INT8 TFLite models (44–138 KB, 3.2–6.4 ms/window).&lt;/li&gt;
+&lt;li&gt;Provenance-stratified analysis shows how device sampling rate bounds achievable detection performance.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&lt;figure id="figure-on-device-sensing-three-model-inference-and-majority-vote-decision-source-githubcommuhammedsararealtimeeq"&gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="On-device pipeline"
+srcset="https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/architecture_hu_8a84e44b9717505b.webp 320w, https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/architecture_hu_8f2cc8b80e4c6ac6.webp 480w, https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/architecture_hu_5228c303b72856dc.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://muhammedsara.github.io/publication/cluster-2027-edge-ai-seismic/architecture_hu_8a84e44b9717505b.webp"
+width="760"
+height="465"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;figcaption&gt;
+On-device sensing, three-model inference and majority-vote decision (source: github.com/muhammedsara/realtimeeq)
+&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item><item><title>End-to-end Learning Model Design for Steering Autonomous Vehicle</title><link>https://muhammedsara.github.io/publication/journal-article/</link><pubDate>Mon, 01 Jan 2018 00:00:00 +0000</pubDate><guid>https://muhammedsara.github.io/publication/journal-article/</guid><description/></item></channel></rss>
